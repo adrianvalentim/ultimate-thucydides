@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "title": "Public-domain Thucydides reading companions",
+  "downloaded": "2026-08-30",
+  "rights": {
+    "jurisdiction": "United States",
+    "cutoff": "Exact retained editions were first published no later than 1923, before the January 1, 1931 public-domain cutoff stated by the U.S. Copyright Office for 2026.",
+    "authorityUrl": "https://www.copyright.gov/circs/circ15a.pdf",
+    "warning": "Copyright status may differ outside the United States. Reassess any substituted or later revised edition."
+  },
+  "conventions": {
+    "sourceFiles": "Immutable downloaded artifacts.",
+    "ocrFiles": "Upstream Internet Archive OCR for discovery only; verify quotations, names, Greek, punctuation, and page references against the scan.",
+    "scholarlyUse": "Historical scholarship is a lead and an object of reception study, not a substitute for current, precisely cited scholarship."
+  },
+  "works": [
+    {
+      "id": "arnold-tiddeman",
+      "category": "commentary",
+      "title": "The History of the Peloponnesian War, by Thucydides: Illustrated by Maps, Taken Entirely from Actual Surveys; with Notes, Chiefly Historical and Geographical",
+      "contributors": ["Thomas Arnold", "R. P. G. Tiddeman"],
+      "publication": "Mixed-edition three-volume set: 1882, 1890, 1868",
+      "languages": ["grc", "en"],
+      "bestFor": ["historical commentary", "geography", "philology", "maps", "all eight books"],
+      "limitations": ["Mixed editions", "Many historical and geographic conclusions require modern verification"],
+      "sourceRecord": "commentary/arnold-tiddeman/SOURCE.md",
+      "files": [
+        {"path": "commentary/arnold-tiddeman/volume-1.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/historyofpelopon01thucuoft/historyofpelopon01thucuoft.pdf"},
+        {"path": "commentary/arnold-tiddeman/volume-1-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/historyofpelopon01thucuoft/historyofpelopon01thucuoft_djvu.txt"},
+        {"path": "commentary/arnold-tiddeman/volume-2.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/historyofpelop02thuc/historyofpelop02thuc.pdf"},
+        {"path": "commentary/arnold-tiddeman/volume-2-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/historyofpelop02thuc/historyofpelop02thuc_djvu.txt"},
+        {"path": "commentary/arnold-tiddeman/volume-3.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/historyofpelo03thuc/historyofpelo03thuc.pdf"},
+        {"path": "commentary/arnold-tiddeman/volume-3-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/historyofpelo03thuc/historyofpelo03thuc_djvu.txt"}
+      ]
+    },
+    {
+      "id": "forbes-book-1-part-1",
+      "category": "commentary",
+      "title": "Thucydides, Book I, Part I: Introduction and Text",
+      "contributors": ["W. H. Forbes"],
+      "publication": "1895",
+      "languages": ["grc", "en"],
+      "bestFor": ["Book I", "introduction", "Greek text", "maps", "current project milestone"],
+      "limitations": ["Part I only; the separate notes volume is not included"],
+      "sourceRecord": "commentary/forbes-book-1/SOURCE.md",
+      "files": [
+        {"path": "commentary/forbes-book-1/part-1-introduction-and-text.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/cu31924086055658/cu31924086055658.pdf"},
+        {"path": "commentary/forbes-book-1/part-1-introduction-and-text-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/cu31924086055658/cu31924086055658_djvu.txt"}
+      ]
+    },
+    {
+      "id": "jowett-1900",
+      "category": "apparatus",
+      "title": "Thucydides Translated into English, to Which Is Prefixed an Essay on Inscriptions and a Note on the Geography of Thucydides",
+      "contributors": ["Benjamin Jowett", "W. H. Forbes", "Evelyn Abbott"],
+      "publication": "Second edition, revised, 1900",
+      "languages": ["en"],
+      "bestFor": ["translation comparison", "inscriptions", "geography", "historical index"],
+      "limitations": ["The revisers explicitly omitted Jowett's separate notes"],
+      "sourceRecord": "apparatus/jowett-1900/SOURCE.md",
+      "files": [
+        {"path": "apparatus/jowett-1900/volume-1.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/thucydidestransl01thuc/thucydidestransl01thuc.pdf"},
+        {"path": "apparatus/jowett-1900/volume-1-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/thucydidestransl01thuc/thucydidestransl01thuc_djvu.txt"},
+        {"path": "apparatus/jowett-1900/volume-2.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/thucydidestransl02thuc/thucydidestransl02thuc.pdf"},
+        {"path": "apparatus/jowett-1900/volume-2-ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/thucydidestransl02thuc/thucydidestransl02thuc_djvu.txt"}
+      ]
+    },
+    {
+      "id": "smith-loeb-first-editions",
+      "category": "apparatus",
+      "title": "Thucydides, with an English Translation by Charles Forster Smith",
+      "contributors": ["Charles Forster Smith"],
+      "publication": "Four volumes, 1919-1923",
+      "languages": ["grc", "en"],
+      "bestFor": ["facing Greek and English", "translation comparison", "maps", "general index"],
+      "limitations": ["Old translation and light apparatus", "No separate OCR artifact retained"],
+      "sourceRecord": "apparatus/smith-loeb/SOURCE.md",
+      "files": [
+        {"path": "apparatus/smith-loeb/volume-1.pdf", "kind": "searchable-scan", "upstreamUrl": "https://ryanfb.xyz/loebolus-data/L108.pdf"},
+        {"path": "apparatus/smith-loeb/volume-2.pdf", "kind": "searchable-scan", "upstreamUrl": "https://ryanfb.xyz/loebolus-data/L109.pdf"},
+        {"path": "apparatus/smith-loeb/volume-3.pdf", "kind": "searchable-scan", "upstreamUrl": "https://ryanfb.xyz/loebolus-data/L110.pdf"},
+        {"path": "apparatus/smith-loeb/volume-4.pdf", "kind": "searchable-scan", "upstreamUrl": "https://ryanfb.xyz/loebolus-data/L169.pdf"}
+      ]
+    },
+    {
+      "id": "cornford-1907",
+      "category": "interpretive-study",
+      "title": "Thucydides Mythistoricus",
+      "contributors": ["Francis Macdonald Cornford"],
+      "publication": "1907",
+      "languages": ["en", "grc"],
+      "bestFor": ["causation", "tragedy", "mythic pattern", "narrative design"],
+      "limitations": ["Influential but controversial thesis"],
+      "sourceRecord": "studies/cornford-1907/SOURCE.md",
+      "files": [
+        {"path": "studies/cornford-1907/scan.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/thucydidesmythis00cornuoft/thucydidesmythis00cornuoft.pdf"},
+        {"path": "studies/cornford-1907/ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/thucydidesmythis00cornuoft/thucydidesmythis00cornuoft_djvu.txt"}
+      ]
+    },
+    {
+      "id": "grundy-1911",
+      "category": "interpretive-study",
+      "title": "Thucydides and the History of His Age",
+      "contributors": ["G. B. Grundy"],
+      "publication": "1911",
+      "languages": ["en", "grc"],
+      "bestFor": ["life", "text", "economics", "strategy", "geography", "method"],
+      "limitations": ["Early twentieth-century reconstructions require modern verification"],
+      "sourceRecord": "studies/grundy-1911/SOURCE.md",
+      "files": [
+        {"path": "studies/grundy-1911/scan.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/cu31924028249955/cu31924028249955.pdf"},
+        {"path": "studies/grundy-1911/ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/cu31924028249955/cu31924028249955_djvu.txt"}
+      ]
+    },
+    {
+      "id": "bury-1909",
+      "category": "historiography",
+      "title": "The Ancient Greek Historians (Harvard Lectures)",
+      "contributors": ["J. B. Bury"],
+      "publication": "1909",
+      "languages": ["en", "grc"],
+      "bestFor": ["historical method", "speeches", "composition", "comparison with Herodotus"],
+      "limitations": ["Relevant core is Lectures III-IV and the appendix, not the whole book"],
+      "sourceRecord": "studies/bury-1909/SOURCE.md",
+      "files": [
+        {"path": "studies/bury-1909/scan.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/cu31924028260317/cu31924028260317.pdf"},
+        {"path": "studies/bury-1909/ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/cu31924028260317/cu31924028260317_djvu.txt"}
+      ]
+    },
+    {
+      "id": "jebb-speeches-1907",
+      "category": "rhetoric",
+      "title": "The Speeches of Thucydides, in Essays and Addresses",
+      "contributors": ["Richard Claverhouse Jebb", "Caroline Jebb"],
+      "publication": "1907; relevant essay originally published in 1880",
+      "languages": ["en", "grc"],
+      "bestFor": ["speeches", "rhetoric", "speech catalog"],
+      "limitations": ["Relevant essay is printed pp. 359-445; most of the volume is unrelated"],
+      "sourceRecord": "studies/jebb-1907/SOURCE.md",
+      "files": [
+        {"path": "studies/jebb-1907/scan.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/essaysaddresses00jebbiala/essaysaddresses00jebbiala.pdf"},
+        {"path": "studies/jebb-1907/ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/essaysaddresses00jebbiala/essaysaddresses00jebbiala_djvu.txt"}
+      ]
+    },
+    {
+      "id": "lamb-1914",
+      "category": "rhetoric",
+      "title": "Clio Enthroned: A Study in Prose-Form in Thucydides",
+      "contributors": ["W. R. M. Lamb"],
+      "publication": "1914",
+      "languages": ["en", "grc"],
+      "bestFor": ["prose form", "rhetoric", "characterization", "drama", "style"],
+      "limitations": ["Retained under the explicit U.S.-jurisdiction public-domain rule", "Not modern scholarship"],
+      "sourceRecord": "studies/lamb-1914/SOURCE.md",
+      "files": [
+        {"path": "studies/lamb-1914/scan.pdf", "kind": "scan", "upstreamUrl": "https://archive.org/download/clioenthronedstu00lambuoft/clioenthronedstu00lambuoft.pdf"},
+        {"path": "studies/lamb-1914/ocr.txt", "kind": "upstream-ocr", "upstreamUrl": "https://archive.org/download/clioenthronedstu00lambuoft/clioenthronedstu00lambuoft_djvu.txt"}
+      ]
+    },
+    {
+      "id": "grote-volumes-6-8",
+      "category": "historical-context",
+      "title": "History of Greece, Volumes VI-VIII",
+      "contributors": ["George Grote"],
+      "publication": "1879 reprint; Project Gutenberg transcriptions released 2016-2017",
+      "languages": ["en"],
+      "bestFor": ["continuous narrative", "war chronology", "nineteenth-century interpretation"],
+      "limitations": ["Not a section-by-section commentary", "Not modern authority"],
+      "sourceRecord": "context/grote-peloponnesian-war/SOURCE.md",
+      "files": [
+        {"path": "context/grote-peloponnesian-war/volume-06.epub", "kind": "epub", "upstreamUrl": "https://www.gutenberg.org/cache/epub/54936/pg54936.epub"},
+        {"path": "context/grote-peloponnesian-war/volume-06.txt", "kind": "plain-text", "upstreamUrl": "https://www.gutenberg.org/cache/epub/54936/pg54936.txt"},
+        {"path": "context/grote-peloponnesian-war/volume-07.epub", "kind": "epub", "upstreamUrl": "https://www.gutenberg.org/cache/epub/51181/pg51181.epub"},
+        {"path": "context/grote-peloponnesian-war/volume-07.txt", "kind": "plain-text", "upstreamUrl": "https://www.gutenberg.org/cache/epub/51181/pg51181.txt"},
+        {"path": "context/grote-peloponnesian-war/volume-08.epub", "kind": "epub", "upstreamUrl": "https://www.gutenberg.org/cache/epub/52119/pg52119.epub"},
+        {"path": "context/grote-peloponnesian-war/volume-08.txt", "kind": "plain-text", "upstreamUrl": "https://www.gutenberg.org/cache/epub/52119/pg52119.txt"}
+      ]
+    }
+  ]
+}

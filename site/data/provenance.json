@@ -1,0 +1,26 @@
+{
+  "generated": true,
+  "generatedAt": "2026-08-30",
+  "files": {
+    "book-1.json": {
+      "source": "derived/project-gutenberg-7142/books/book-1.json",
+      "sha256": "74b67a9d7f82548e53a3c9468cd5e61f77a9ea1e19a4a498e79c0296fd62f012"
+    },
+    "bibliography.json": {
+      "source": "content/bibliography/bibliography.json",
+      "sha256": "9be80655144876fcfaeaa0de83c9ea8e0e568f8a71714c11af37097a41ee1955"
+    },
+    "maps.json": {
+      "source": "content/maps/maps.json",
+      "sha256": "914758fe3f69e392d6b42766b3bd6f797845cdc3a1a1049635c9c6475c17c3b5"
+    },
+    "notes.json": {
+      "source": "content/books/1/parts/01-archaeology-and-method/notes/notes.json",
+      "sha256": "6664d5ef6729133371a2f5747139d143d25d4a11d831cb09e4bb2f43e32ded53"
+    },
+    "visuals.json": {
+      "source": "content/visuals/visuals.json",
+      "sha256": "41ad387cb5cc246a0d58ffb13d16c717bbb3144213710e738db83d43811f0dca"
+    }
+  }
+}

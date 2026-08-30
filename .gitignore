@@ -1,0 +1,31 @@
+# macOS and volume metadata
+.DS_Store
+._*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Dependencies and generated application output
+**/node_modules/
+site/.next/
+site/.vinext/
+site/out/
+site/dist/
+site/.wrangler/
+site/outputs/
+site/work/
+site/coverage/
+site/next-env.d.ts
+
+# Logs and local scratch files
+*.log
+tmp/
+
+# Preserved pre-publication nested repository metadata
+.site-pre-root.git/

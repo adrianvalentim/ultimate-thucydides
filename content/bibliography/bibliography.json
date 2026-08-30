@@ -1,0 +1,68 @@
+[
+  {
+    "id": "gutenberg-7142",
+    "type": "primary-edition",
+    "author": "Thucydides",
+    "title": "The History of the Peloponnesian War",
+    "translator": "Richard Crawley",
+    "publisher": "Project Gutenberg",
+    "edition": "Ebook 7142",
+    "url": "https://www.gutenberg.org/ebooks/7142",
+    "accessed": "2026-08-30"
+  },
+  {
+    "id": "van-wees-2017",
+    "type": "book-chapter",
+    "author": "Hans van Wees",
+    "title": "Thucydides on Early Greek History",
+    "containerTitle": "The Oxford Handbook of Thucydides",
+    "editors": "Sara Forsdyke, Edith Foster, and Ryan Balot",
+    "publisher": "Oxford University Press",
+    "year": 2017,
+    "pages": "39–62",
+    "doi": "10.1093/oxfordhb/9780199340385.013.2",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/1544227/",
+    "access": "Author-accepted manuscript available through UCL Discovery"
+  },
+  {
+    "id": "unesco-mycenae-tiryns",
+    "type": "institutional-record",
+    "author": "UNESCO World Heritage Centre",
+    "title": "Archaeological Sites of Mycenae and Tiryns",
+    "identifier": "World Heritage List 941",
+    "url": "https://whc.unesco.org/en/list/941",
+    "license": "Page description: CC BY-SA 3.0 IGO",
+    "accessed": "2026-08-30"
+  },
+  {
+    "id": "met-247176",
+    "type": "museum-record",
+    "author": "The Metropolitan Museum of Art",
+    "title": "Terracotta krater",
+    "date": "ca. 13th century BCE",
+    "culture": "Mycenaean; Late Helladic IIIB",
+    "objectNumber": "06.1021.2",
+    "url": "https://www.metmuseum.org/art/collection/search/247176",
+    "license": "Public Domain",
+    "accessed": "2026-08-30"
+  },
+  {
+    "id": "natural-earth-v5.1.2",
+    "type": "dataset",
+    "author": "Natural Earth",
+    "title": "1:110m Physical Vectors — Land",
+    "version": "5.1.2",
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "license": "Public Domain",
+    "accessed": "2026-08-30"
+  },
+  {
+    "id": "pleiades",
+    "type": "dataset",
+    "author": "Pleiades",
+    "title": "A Community-Built Gazetteer and Graph of Ancient Places",
+    "url": "https://pleiades.stoa.org/",
+    "license": "CC BY 3.0",
+    "accessed": "2026-08-30"
+  }
+]

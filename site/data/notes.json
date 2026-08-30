@@ -1,0 +1,157 @@
+[
+  {
+    "id": "b1p1-power-model",
+    "section": "1.1",
+    "title": "Power and the means of war",
+    "thesis": "The Archaeology is less a chronicle of old times than an inquiry into the means by which great wars become possible.",
+    "body": [
+      "The stages of the argument are plain. Security permits intercourse; intercourse brings money; money maintains fleets; fleets extend both revenue and command. On Van Wees’s reading, sections 1.1–1.21 are governed throughout by this accumulation of power.",
+      "But the measure is Thucydides’ own. A past without the resources of a naval and tributary state must appear small beside the Athens of the fifth century; the inquiry is therefore also an Athenian way of judging greatness."
+    ],
+    "category": "historiography",
+    "status": "debated",
+    "citations": [
+      { "key": "van-wees-2017", "locator": "pp. 39–43, esp. 39–41" }
+    ],
+    "people": ["thucydides"],
+    "places": ["athens"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-planting-investment",
+    "section": "1.2",
+    "title": "The force of “never planting”",
+    "thesis": "The word rendered “planting” concerns vines, olives, and fruit trees, and thus the husbandry least compatible with an unsettled life.",
+    "body": [
+      "Crawley’s phrase need not imply that the land went altogether untilled. The Greek phyteuein is used more strictly of trees and vines, not of the grain that might be sown and gathered within a season.",
+      "The point is thus one of permanence. Men who expected to be driven out would not bestow years upon crops which neither followed them nor quickly repaid their labour. Thucydides is describing the poverty bred by insecurity, not a country without agriculture."
+    ],
+    "category": "language-and-economy",
+    "status": "consensus",
+    "citations": [
+      { "key": "van-wees-2017", "locator": "pp. 45–46 and nn. 3" }
+    ],
+    "people": ["thucydides"],
+    "places": ["attica"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-minos-model",
+    "section": "1.4",
+    "title": "Minos and the uses of tradition",
+    "thesis": "In Minos, Thucydides finds the earliest example of dominion at sea joined to revenue, security, and command.",
+    "body": [
+      "No material proof is offered that one Cretan king possessed an Aegean empire. Thucydides has received a tradition and made it answer to his account of power.",
+      "Nor is his Minos the mere conqueror or exactor of tribute found elsewhere. He clears the sea of pirates, secures its passages, improves his revenue, and plants his sons in the islands: in short, he resembles the ruler of a fifth-century sea power."
+    ],
+    "category": "evidence-and-inference",
+    "status": "debated",
+    "citations": [
+      { "key": "van-wees-2017", "locator": "pp. 45–47" }
+    ],
+    "people": ["minos", "thucydides"],
+    "places": ["crete", "cyclades"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-dress-evidence",
+    "section": "1.6",
+    "title": "Custom as a witness",
+    "thesis": "Dress and athletic practice serve Thucydides as surviving witnesses to changes for which no written record remained.",
+    "body": [
+      "A fashion still observed among neighbouring peoples is made to disclose an earlier condition of Greece. What chronicles could not supply, comparison with living custom is called upon to recover.",
+      "The comparison is not without prejudice. Athens and Sparta occupy the place of the modern, while others are required to preserve the Greek past for their inspection. The evidence is real; the order imposed upon it is Thucydides’ own."
+    ],
+    "category": "historiography",
+    "status": "debated",
+    "citations": [
+      { "key": "van-wees-2017", "locator": "pp. 43–44" }
+    ],
+    "people": ["thucydides"],
+    "places": ["athens", "sparta"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-mycenae-scale",
+    "section": "1.10",
+    "title": "What the stones can prove",
+    "thesis": "The monuments prove Mycenae a great palatial centre; they cannot of themselves measure the obedience once paid to its king.",
+    "body": [
+      "Excavation has supplied evidence denied to Thucydides: walls of extraordinary labour, rich graves, works of accomplished craftsmen, and the records of a palace which commanded the Argolid plain.",
+      "These things establish the greatness of the place in the Late Bronze Age. They neither muster Agamemnon’s confederacy nor assign Homer’s kingdom to a single stratum of ruins. Between the power of a city and the power of its prince, the stones leave room for judgment."
+    ],
+    "category": "archaeology",
+    "status": "consensus",
+    "citations": [
+      { "key": "unesco-mycenae-tiryns", "locator": "Brief synthesis and criteria iii–iv" }
+    ],
+    "people": ["agamemnon", "thucydides"],
+    "places": ["mycenae"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-trireme-organization",
+    "section": "1.13",
+    "title": "More than a different ship",
+    "thesis": "The trireme marks a change not only in the vessel, but in the public resources required to build, man, and direct it.",
+    "body": [
+      "The older expeditions might be made in private vessels, by crews prepared to fight when they had done rowing. The trireme demanded many trained oarsmen, continual expense, and yet carried comparatively few soldiers.",
+      "Its importance, as Van Wees observes, is consequently political as well as naval. Such fleets belong to communities able to collect money, maintain hulls, assemble crews, and act under one direction. Thucydides does not state all this; the organization is the necessary inference from his ships."
+    ],
+    "category": "naval-institutions",
+    "status": "inference",
+    "citations": [
+      { "key": "van-wees-2017", "locator": "pp. 49–50" }
+    ],
+    "people": ["thucydides"],
+    "places": ["corinth"],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  },
+  {
+    "id": "b1p1-speeches-method",
+    "section": "1.22",
+    "title": "The words and the deeds",
+    "thesis": "For speeches Thucydides promises the sense demanded by the occasion; for actions he promises inquiry, comparison, and such certainty as witnesses allow.",
+    "body": [
+      "The speeches are therefore not transcripts. What was actually said remains a restraint upon the historian, but necessity and the occasion govern the form in which he restores it.",
+      "Deeds are submitted to another trial. Report is not admitted merely because it is heard; witnesses differ, and each account must be examined. The passage declares both a method and its limits: it warrants neither perfect neutrality nor the recovery of any speaker’s exact words."
+    ],
+    "category": "historical-method",
+    "status": "consensus",
+    "citations": [
+      { "key": "gutenberg-7142", "locator": "Thucydides 1.22.1–4" },
+      { "key": "van-wees-2017", "locator": "pp. 39–40 on the methodological frame" }
+    ],
+    "people": ["thucydides"],
+    "places": [],
+    "author": "Pilot editorial team",
+    "reviewer": null,
+    "reviewStatus": "pilot-unreviewed",
+    "created": "2026-08-30",
+    "revised": "2026-08-30"
+  }
+]

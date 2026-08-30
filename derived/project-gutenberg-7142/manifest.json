@@ -1,0 +1,161 @@
+{
+  "scriptVersion": 1,
+  "source": {
+    "ebook": 7142,
+    "page": "https://www.gutenberg.org/ebooks/7142",
+    "archive": "source/project-gutenberg-7142/pg7142-h.zip",
+    "archiveSha256": "74e6fb00de85f81429f9e0cc90b9bad1b0d69cf7879fae6c00b275cc2ed71746",
+    "member": "pg7142-images.html"
+  },
+  "boundaryGuide": {
+    "manifest": "source/section-boundaries/crawley-numbered-sections.json",
+    "manifestSha256": "3320e768fd47e62a9bf32a5817860db155cdcd7e4faac702af4b744d07e81e3a",
+    "purpose": "Numbered section boundaries only; emitted prose comes from Gutenberg.",
+    "archivedSourceFiles": {
+      "book-1.html": "741552002ff891ed4289bdb984cf1c7afa29b878f6664abff540533dfb6b24fd",
+      "book-2.html": "6aeaabf4c4b118924942ea67bcbacd441bf580335c9b573e2fa858ca765a2cf8",
+      "book-3.html": "d5b0ea9adde0999b6cf70ebb9df400a7725a0e2ef646ac838aea0d448f32f4fb",
+      "book-4.html": "44d59358e188d407498720a38590b73695806f7dded4d9bec3f568de02d3590d",
+      "book-5.html": "2a214c6ba089ea647f16ce0380f49eb4247c298c095aa342809b3bac49afef71",
+      "book-6.html": "f0e808aab4840f83695d6ca7228c1e200bd551b70085b30b8e40442d6bb7bc9e",
+      "book-7.html": "b5fa4f632ef1042ca899678ba1ec3f8373252e2f4e50168a3718ef5f017a91f7",
+      "book-8.html": "c7dd5ac382899a5cc3a1db91b5d4e37d929607a287c5aadfe5bc178184b1ae7f"
+    }
+  },
+  "validation": {
+    "books": {
+      "1": {
+        "sections": 146,
+        "expectedSections": 146,
+        "normalizedTokenCoverage": true,
+        "firstSection": "1.1",
+        "lastSection": "1.146"
+      },
+      "2": {
+        "sections": 103,
+        "expectedSections": 103,
+        "normalizedTokenCoverage": true,
+        "firstSection": "2.1",
+        "lastSection": "2.103"
+      },
+      "3": {
+        "sections": 116,
+        "expectedSections": 116,
+        "normalizedTokenCoverage": true,
+        "firstSection": "3.1",
+        "lastSection": "3.116"
+      },
+      "4": {
+        "sections": 135,
+        "expectedSections": 135,
+        "normalizedTokenCoverage": true,
+        "firstSection": "4.1",
+        "lastSection": "4.135"
+      },
+      "5": {
+        "sections": 116,
+        "expectedSections": 116,
+        "normalizedTokenCoverage": true,
+        "firstSection": "5.1",
+        "lastSection": "5.116"
+      },
+      "6": {
+        "sections": 105,
+        "expectedSections": 105,
+        "normalizedTokenCoverage": true,
+        "firstSection": "6.1",
+        "lastSection": "6.105"
+      },
+      "7": {
+        "sections": 87,
+        "expectedSections": 87,
+        "normalizedTokenCoverage": true,
+        "firstSection": "7.1",
+        "lastSection": "7.87"
+      },
+      "8": {
+        "sections": 109,
+        "expectedSections": 109,
+        "normalizedTokenCoverage": true,
+        "firstSection": "8.1",
+        "lastSection": "8.109"
+      }
+    },
+    "book_1_parts": {
+      "1": {
+        "title": "Archaeology and method",
+        "file": "book-1-parts/01-archaeology-and-method.md",
+        "firstSection": "1.1",
+        "lastSection": "1.23",
+        "sections": 23
+      },
+      "2": {
+        "title": "Epidamnus and Corcyra",
+        "file": "book-1-parts/02-epidamnus-and-corcyra.md",
+        "firstSection": "1.24",
+        "lastSection": "1.55",
+        "sections": 32
+      },
+      "3": {
+        "title": "Potidaea",
+        "file": "book-1-parts/03-potidaea.md",
+        "firstSection": "1.56",
+        "lastSection": "1.66",
+        "sections": 11
+      },
+      "4": {
+        "title": "Grievances, speeches, and the Spartan decision",
+        "file": "book-1-parts/04-spartan-debate.md",
+        "firstSection": "1.67",
+        "lastSection": "1.88",
+        "sections": 22
+      },
+      "5": {
+        "title": "The Pentecontaetia and the deeper cause",
+        "file": "book-1-parts/05-pentecontaetia.md",
+        "firstSection": "1.89",
+        "lastSection": "1.118",
+        "sections": 30
+      },
+      "6": {
+        "title": "Final diplomacy, sacred curses, Pausanias, and Themistocles",
+        "file": "book-1-parts/06-final-diplomacy.md",
+        "firstSection": "1.119",
+        "lastSection": "1.138",
+        "sections": 20
+      },
+      "7": {
+        "title": "Ultimatums and Pericles' response",
+        "file": "book-1-parts/07-pericles-response.md",
+        "firstSection": "1.139",
+        "lastSection": "1.146",
+        "sections": 8
+      }
+    }
+  },
+  "generatedFiles": {
+    "book-1-parts/01-archaeology-and-method.md": "f4d097cf08b768161dc760908d4c234dedfc0d7d79c3e04ceb2846eb548180eb",
+    "book-1-parts/02-epidamnus-and-corcyra.md": "36545dfeaa73298d80743f007f478a3a01a3b8b95456e3e2fceffff962e8127f",
+    "book-1-parts/03-potidaea.md": "0763005b154c83f6e6770dff07d0fac3ea2f667ea6f1379632f3bf6348de146a",
+    "book-1-parts/04-spartan-debate.md": "bd1fd2aca1ee70ab5c5a66289bfbe7fe886ea9d4b26f12ad89d326ab7a07ff8f",
+    "book-1-parts/05-pentecontaetia.md": "61f0bbf46993a11ca88298f76fcbaf9877c529be50b06ef193adca086b92e06e",
+    "book-1-parts/06-final-diplomacy.md": "d1ded5f4e68fc4a787190dd8d9a7cc75f7956da15fde3af87e7453fe252d8bb0",
+    "book-1-parts/07-pericles-response.md": "0a5a583e4f003b3f32d420bfba47f8b5ddac98a658660553774dcedc42fff6a7",
+    "books/book-1.json": "74b67a9d7f82548e53a3c9468cd5e61f77a9ea1e19a4a498e79c0296fd62f012",
+    "books/book-1.md": "2f8cefdfc3985ea989af626c34f4f025923fa709fa0556b2510bd85f1e98125a",
+    "books/book-2.json": "e03e380fe19aae413d866bee7b1644521db09f4147857cdbad7ffcba4f17c875",
+    "books/book-2.md": "0ace1d44cea226655a41208b0bfdfd91e608091ab6aa4fd2aeda3aada5718563",
+    "books/book-3.json": "ce03bbfe1ea5daee6957b1bf4bab4f7c59229867329b77d2bb4bd79fb5faae1e",
+    "books/book-3.md": "50d96fc1b5b6b7d83fc8807f12653892c36c3ccaa9029a18abde0596fbf41b16",
+    "books/book-4.json": "283031c00c79275df296c01ca7418a42ff0e92013563d464d361eebff87f76d6",
+    "books/book-4.md": "9de61c2393b14f083244a0da94a1becea0ca3618df320aadccf2d5e7f464e447",
+    "books/book-5.json": "079bde9bf23a192162e28ca8b4061b8717fb19248e5d9ed67bf5bf818b9b933e",
+    "books/book-5.md": "703b362bc3047e4f771c8243ca69ce71ff8d5378802168a820023fc5c91bd2df",
+    "books/book-6.json": "d5414bbf52630dd8ed0df50b85b5ce40e81b33bb253873163b4217edf927618c",
+    "books/book-6.md": "fc18fe65b360d72d2add71f1b3c312acdaa6a435085cfff357e89f0c00b2bbbd",
+    "books/book-7.json": "323181fe3d2c44c1755c5fe26a898cd51e7bd836b886daf447d7330179eaed15",
+    "books/book-7.md": "9c7d26cd4bc00947ce5f292e06aa795de9f59b20f004749b3b2e57b1187c534c",
+    "books/book-8.json": "c7c86477895f391430ed3364b476c32f01f26a06350417e0fc6b1673c252a2fb",
+    "books/book-8.md": "831aa5acde347c1d2754a86fe8abb715e7979e5ec43cf75c33f0caf14e161ab0"
+  }
+}

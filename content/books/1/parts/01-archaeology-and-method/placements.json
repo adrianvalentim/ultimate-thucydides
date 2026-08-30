@@ -1,0 +1,29 @@
+{
+  "book": 1,
+  "part": 1,
+  "range": "1.1–1.23",
+  "notes": [
+    "b1p1-power-model",
+    "b1p1-planting-investment",
+    "b1p1-minos-model",
+    "b1p1-dress-evidence",
+    "b1p1-mycenae-scale",
+    "b1p1-trireme-organization",
+    "b1p1-speeches-method"
+  ],
+  "visuals": [
+    { "id": "map-aegean-part-1", "afterSection": "1.3" },
+    { "id": "map-minos-island-world", "afterSection": "1.4" },
+    { "id": "met-minoan-griffin-seal-248876", "afterSection": "1.4" },
+    { "id": "met-cypriot-ship-model-241307", "afterSection": "1.5" },
+    { "id": "met-attic-athletes-stamnos-254885", "afterSection": "1.6" },
+    { "id": "met-attic-warships-krater-253422", "afterSection": "1.8" },
+    { "id": "met-mycenaean-krater-247176", "afterSection": "1.10" },
+    { "id": "commons-mycenae-lion-gate-rokaszil", "afterSection": "1.10" },
+    { "id": "map-mycenae-baedeker-1894", "afterSection": "1.10" },
+    { "id": "map-trojan-comparison", "afterSection": "1.10" },
+    { "id": "map-trojan-war-duval-1665", "afterSection": "1.11" },
+    { "id": "map-dorian-migration-spruner-1865", "afterSection": "1.12" },
+    { "id": "map-early-naval-powers", "afterSection": "1.13" }
+  ]
+}

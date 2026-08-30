@@ -1,0 +1,90 @@
+[
+  {
+    "id": "athens",
+    "label": "Athens",
+    "pleiadesId": "579885",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/579885",
+    "coordinates": [23.7275, 37.9838],
+    "mapPlacement": { "dx": 16, "dy": -14 }
+  },
+  {
+    "id": "corinth",
+    "label": "Corinth",
+    "pleiadesId": "570182",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/570182",
+    "coordinates": [22.8792, 37.9064],
+    "mapPlacement": { "dx": -18, "dy": 28, "anchor": "end" }
+  },
+  {
+    "id": "mycenae",
+    "label": "Mycenae",
+    "pleiadesId": "570491",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/570491",
+    "coordinates": [22.756, 37.7308],
+    "mapPlacement": { "dx": -28, "dy": -20, "anchor": "end" }
+  },
+  {
+    "id": "sparta",
+    "label": "Sparta",
+    "pleiadesId": "570685",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/570685",
+    "coordinates": [22.4297, 37.0755],
+    "mapPlacement": { "dx": -18, "dy": 28, "anchor": "end" }
+  },
+  {
+    "id": "delos",
+    "label": "Delos",
+    "pleiadesId": "599588",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/599588",
+    "coordinates": [25.2674, 37.396],
+    "mapPlacement": { "dx": 16, "dy": 22 }
+  },
+  {
+    "id": "crete",
+    "label": "Crete",
+    "pleiadesId": "589748",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/589748",
+    "coordinates": [24.8093, 35.2401],
+    "mapPlacement": { "dx": 18, "dy": 26 }
+  },
+  {
+    "id": "phthiotis",
+    "label": "Phthiotis",
+    "pleiadesId": "541071",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/541071",
+    "coordinates": [22.435, 38.9],
+    "mapPlacement": { "dx": -18, "dy": -16, "anchor": "end" }
+  },
+  {
+    "id": "troy",
+    "label": "Troy",
+    "pleiadesId": "550595",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/550595",
+    "coordinates": [26.2389, 39.9575],
+    "mapPlacement": { "dx": 18, "dy": -14 }
+  },
+  {
+    "id": "corcyra",
+    "label": "Corcyra",
+    "pleiadesId": "530834",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/530834",
+    "coordinates": [19.92178, 39.60733],
+    "mapPlacement": { "dx": 18, "dy": 24 }
+  },
+  {
+    "id": "samos",
+    "label": "Samos",
+    "pleiadesId": "599925",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/599925",
+    "coordinates": [26.944483, 37.68825],
+    "mapPlacement": { "dx": 18, "dy": 24 }
+  },
+  {
+    "id": "phocaea",
+    "label": "Phocaea",
+    "pleiadesId": "550823",
+    "pleiadesUrl": "https://pleiades.stoa.org/places/550823",
+    "coordinates": [26.75261, 38.6684],
+    "mapPlacement": { "dx": 18, "dy": -14 }
+  }
+]
